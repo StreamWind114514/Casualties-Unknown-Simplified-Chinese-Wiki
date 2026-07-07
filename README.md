@@ -1,3 +1,5 @@
+# 注意：该仓库已归档，请前往[新仓库](https://github.com/dodo23333/cu-chinese-wiki-translations.git)
+
 # scavprototype 维基简中翻译补丁
 
 ## 文件说明
