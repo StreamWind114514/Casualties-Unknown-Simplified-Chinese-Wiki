@@ -1,6 +1,8 @@
 # 注意：该仓库已归档，请前往[新仓库](https://github.com/dodo23333/cu-chinese-wiki-translations.git)
 
-该仓库仍然会保留，提供制作组名单与早期版本的维基中文
+该仓库仍然会保留，提供贡献名单与早期版本的维基中文
+
+[贡献名单](CONTRIBUTORS.md)
 
 # scavprototype 维基简中翻译补丁
 
